@@ -55,6 +55,11 @@ $(document).ready(function() {
         $('#error_message').hide();
     });
 
+    //Ask before deleting an item (the delete button is new in 2026)
+    $('#deleteitem').submit(function(){
+        return confirm('Delete this item?');
+    });
+
     $('tr[name=itemrow]').click(function(){
         $('#edititem_id').val(this.id);
         $('#edititem').submit();
