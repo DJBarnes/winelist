@@ -25,6 +25,7 @@ x-php: &php
     APP_URL: ${APP_URL:-http://localhost}
     WINELIST_DEMO_PASSWORD: ${WINELIST_DEMO_PASSWORD:-password}
     WINELIST_NIGHTLY_RESET: ${WINELIST_NIGHTLY_RESET:-false}
+    WINELIST_RESET_TIME: ${WINELIST_RESET_TIME:-03:00}
   volumes:
     - data:/data
   # Laravel's caches. 82 is www-data in the Alpine images.
